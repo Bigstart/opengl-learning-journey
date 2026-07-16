@@ -1,0 +1,12 @@
+# 忽略 CMake 生成的构建目录
+build/
+
+# 忽略 Visual Studio 的本地缓存和用户设置
+.vs/
+*.user
+*.suo
+
+# 忽略编译出的可执行文件（以防万一）
+*.exe
+*.pdb
+*.ilk
